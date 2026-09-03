@@ -1,94 +1,82 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=200&section=header&text=Vaishnav%20Balpande&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%26%20Embedded%20Engineer%20%7C%20Autonomous%20Robotics%20%7C%20Applied%20AI&descAlignY=58&descSize=18" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.png">
+  <img src="header-light.png" width="100%" alt="Vaishnav Balpande. I build intelligent hardware.">
+</picture>
 
-  <br>
+I study computer science with AI and machine learning at Ramdeobaba University in Nagpur, India. I like taking an idea all the way to a working device: the circuit, the firmware, the software around it, and the AI that makes it useful.
 
-  <a href="https://projectsbyvaish.onrender.com/"><img src="https://img.shields.io/badge/Live_Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/vaishnav-balpande-825715338/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:vaishdev.work@gmail.com"><img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/NodeNexus"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>
+**[Portfolio](https://projectsbyvaish.onrender.com/)** · **[All my projects](https://nodenexus.github.io/NodeNexus/)** · **[LinkedIn](https://www.linkedin.com/in/vaishnav-balpande-825715338/)** · **[vaishdev.work@gmail.com](mailto:vaishdev.work@gmail.com)**
 
-<br>
+## Selected projects
 
-## ⚡ Engineering at the Silicon & Intelligence Boundary
+Every project has its own page, and most of them can be tried there: the device demos follow the same rules as the firmware on the board.
 
 <table>
 <tr>
-<td width="58%" valign="top">
-
-### 👨‍💻 About Me
-I build at the intersection of **bare-metal hardware and intelligent systems** — bridging low-level microcontroller firmware, autonomous robotics, and modern multi-agent AI pipelines.
-
-- 🛠️ **Embedded & Firmware:** Architecting modular C++ runtime environments (like **PocketOS**) on ESP32-S3 with custom graphics drivers, NVS persistence, and hardware-level peripherals.
-- 🤖 **Autonomous Robotics:** Developing camera-driven, GPS-denied autonomous navigation systems for outdoor Unmanned Ground Vehicles (**BEL Problem Statement #26126**).
-- 🧠 **Applied AI & Agents:** Designing real-time multi-agent workflows (**AMD Developer Hackathon 2026**) deployed on enterprise accelerator infrastructure.
-- 📍 **Focus:** Embedded Systems • Computer Vision • Autonomous Navigation • Edge AI
-
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/POCKETOS/"><img src="https://nodenexus.github.io/POCKETOS/preview.png" alt="PocketOS running in the browser"></a>
+<h3><a href="https://github.com/NodeNexus/POCKETOS">PocketOS</a></h3>
+A small operating system for a handheld you can build yourself: an ESP32-S3, a 128 × 128 display and three buttons. The page runs the real firmware.
+<br><br><sub>C++ · ESP32-S3 · WebAssembly</sub>
 </td>
-<td width="42%" align="center" valign="middle">
-
-**Engineering Workbench**
-<br><br>
-<img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/main/workspace.jpg" width="100%" style="border-radius:8px; border:1px solid #30363D;" alt="Engineering Workbench"/>
-
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/PiPilot/"><img src="https://nodenexus.github.io/PiPilot/preview.png" alt="PiPilot, an Android app for a Raspberry Pi"></a>
+<h3><a href="https://github.com/NodeNexus/PiPilot">PiPilot</a></h3>
+Look after a Raspberry Pi from an Android phone. An AI assistant may suggest changes, but nothing runs until a fingerprint approves it.
+<br><br><sub>Kotlin · Node.js · Tailscale</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/Predictive-Machine-Health-Monitoring-for-Early-Failure-Detection-Preventive-Maintenance/"><img src="https://nodenexus.github.io/Predictive-Machine-Health-Monitoring-for-Early-Failure-Detection-Preventive-Maintenance/preview.png" alt="Machine health monitor"></a>
+<h3><a href="https://github.com/NodeNexus/Predictive-Machine-Health-Monitoring-for-Early-Failure-Detection-Preventive-Maintenance">Machine health monitor</a></h3>
+Watches machines through heat, vibration and sound. In a test on sound recordings it had not heard before, it caught 41 of 42 faulty ones.
+<br><br><sub>Python · Machine learning · Signal processing</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/whatnode/"><img src="https://nodenexus.github.io/whatnode/preview.png" alt="WhatNode, a WhatsApp client for Windows"></a>
+<h3><a href="https://github.com/NodeNexus/whatnode">WhatNode</a></h3>
+A small, fast WhatsApp client for Windows, without a browser inside. Unofficial and open source.
+<br><br><sub>Rust · Slint</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/SBETS/"><img src="https://nodenexus.github.io/SBETS/preview.png" alt="SBETS, an expense book for UPI payments"></a>
+<h3><a href="https://github.com/NodeNexus/SBETS">SBETS</a></h3>
+An expense book for UPI payments. Scan the code before you pay, and the payment is in the book.
+<br><br><sub>JavaScript · Works offline</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://nodenexus.github.io/BuckMe/"><img src="https://nodenexus.github.io/BuckMe/preview.png" alt="BuckMe, an expense book for Android"></a>
+<h3><a href="https://github.com/NodeNexus/BuckMe">BuckMe</a></h3>
+An expense book for Android: one balance in rupees that goes down as you spend, and a warning before the month's budget is gone.
+<br><br><sub>Kotlin · Jetpack Compose</sub>
 </td>
 </tr>
 </table>
 
----
+There are 40 more, from a line follower to a smart shopping cart: **[see them all](https://nodenexus.github.io/NodeNexus/)**.
 
-## 🚀 Flagship Engineering Projects
+## On the bench
 
-| Project | Domain | Architecture & Stack | Key Highlights |
-|:---|:---|:---|:---|
-| 📱 **[PocketOS](https://github.com/NodeNexus/POCKETOS)** | **Embedded OS / Firmware** | `C++` `ESP32-S3` `ST7735 TFT` `FreeRTOS` | Modular application-based operating environment for ESP32-S3-Zero. Features animated 3x3 launcher, persistent NVS flash settings, and custom GUI. |
-| 🦯 **UniStick.Co-Pi** | **IoT & Assistive Robotics** | `Python` `Raspberry Pi` `Sensors` `Twilio` | Smart IoT assistive navigation system with ultrasonic obstacle telemetry, real-time sensor processing, and emergency SMS companion. |
-| 🛰️ **VisionNav UGV** | **Robotics & Computer Vision** | `Python` `OpenCV` `PyTorch` `Depth-Pro` | **Bharat Electronics Limited (BEL)** camera-driven autonomous navigation for outdoor UGVs in GPS-denied environments. Traversability and visual odometry. |
-| 💳 **[SBETS](https://github.com/NodeNexus/SBETS)** | **Fintech & Full-Stack Systems** | `JavaScript` `Node.js` `Express` `Chart.js` | Business expense tracking platform with simulated QR/UPI payment flows, automated category budgeting, and real-time spending analytics. |
+<img src="workspace.jpg" width="300" align="right" alt="My workbench: a spider robot with servo legs, a multimeter and a soldering iron">
 
----
+These are not public yet.
 
-## 🛠️ Technical Stack & Tooling
+- **VisionNav UGV**: a ground vehicle that finds its way outdoors with a camera and without GPS, for problem statement #26126 of Bharat Electronics Limited.
+- **UniStick.Co-Pi**: a stick for people who cannot see well. It notices obstacles and sends a text message in an emergency.
+- **A Fallout watch**: a working wrist computer in the style of the Pip-Boy.
+- **A spider robot**: a walking robot with servo legs, the one in the picture.
 
-<div align="left">
+Two of my patent applications are published, a third is filed, and I hold one design patent. The [portfolio](https://projectsbyvaish.onrender.com/) has the details.
 
-### 🔌 Embedded Systems & Hardware
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cpp&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![Protocols](https://img.shields.io/badge/SPI_/_I2C_/_UART-333333?style=flat-square)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008080?style=flat-square)
+## What I work with
 
-### 🧠 Robotics, Vision & Machine Learning
-![Python](https://img.shields.io/badge/Python_3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI_Agents-FF6B6B?style=flat-square)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Depth_Estimation-4A90E2?style=flat-square)
+- **Devices**: C, C++, ESP32, Arduino, Raspberry Pi, FreeRTOS, SPI, I2C, UART, LoRa
+- **AI and vision**: Python, PyTorch, OpenCV, scikit-learn, CrewAI, LangChain
+- **Software**: TypeScript, Kotlin, Node.js, MySQL, MongoDB, Linux, Git
 
-### 💻 Web Systems, Cloud & Tooling
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_/_Bash-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br clear="right">
 
-</div>
-
----
-
-## 📊 Contribution Activity
-
-<div align="center">
-  <img src="https://github.com/NodeNexus/NodeNexus/blob/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
-</div>
-
-<br>
-
-<div align="center">
-  <sub>Built with precision. Constantly learning, architecting, and shipping.</sub>
-</div>
+<img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake that eats my GitHub contributions of the last year">
