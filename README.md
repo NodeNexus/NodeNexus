@@ -56,7 +56,7 @@ An expense book for Android: one balance in rupees that goes down as you spend, 
 </tr>
 </table>
 
-There are 40 more, from a line follower to a smart shopping cart: **[see them all](https://nodenexus.github.io/NodeNexus/)**.
+There are 42 more, from a line follower to a smart shopping cart: **[see them all](https://nodenexus.github.io/NodeNexus/)**.
 
 ## On the bench
 
