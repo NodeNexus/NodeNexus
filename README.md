@@ -32,11 +32,11 @@ I'm Vaishnav, a third-year CSE (AI & ML) student at Ramdeobaba University in Nag
 
 ### Patents
 
-| Title | Status |
+| Title | Application |
 |:--|:--|
-| An Air Cooler | application 202621001788, published February 2026 |
-| A Device for Assisting a User Having Colour Vision Deficiency | application published |
-| A System for Farm Monitoring and Irrigation Control (LoRa) | application filed December 2026 |
+| An Air Cooler | published February 2026, no. 202621001788 |
+| A Device for Assisting a User Having Colour Vision Deficiency | published |
+| A System for Farm Monitoring and Irrigation Control (LoRa) | filed December 2026 |
 | Soap Dispenser | design patent |
 
 <picture>
