@@ -7,7 +7,7 @@
 | the pins, and what stands next to them | [pins.mjs](pins.mjs) |
 | the lines in the serial monitor | `news` and `log` in [monitor.mjs](monitor.mjs) |
 | the board | [board.mjs](board.mjs) |
-| the film on its screen | [pocketos.png](pocketos.png), 78 pictures of 128 × 128, and [pocketos.json](pocketos.json), which says how long each one stays |
+| the film on its screen | [film.mjs](film.mjs), which plays [PocketOS](https://github.com/NodeNexus/POCKETOS) in its simulator and films it |
 
 After a push to `main`, the profile has the new pictures within a few minutes. To see them before that:
 
