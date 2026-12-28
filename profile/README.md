@@ -19,7 +19,7 @@ There is nothing to install, Node.js 20 or later is enough. The pictures come in
 
 ## Made with
 
-- the fonts [Barlow](https://github.com/jpt/barlow) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), cut down to the letters that are needed, under the [SIL Open Font License](fonts/LICENSE-Barlow.txt)
+- the fonts [Barlow](https://github.com/jpt/barlow) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), cut down to the letters that are needed. Both are under the SIL Open Font License ([Barlow](fonts/LICENSE-Barlow.txt), [JetBrains Mono](fonts/LICENSE-JetBrainsMono.txt))
 - the logos of [Simple Icons](https://simpleicons.org)
 - the Hershey letters for the print on the board, see [silk.mjs](silk.mjs)
 - [snk](https://github.com/Platane/snk) for the snake
