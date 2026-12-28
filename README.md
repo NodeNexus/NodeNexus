@@ -58,6 +58,10 @@ An expense book for Android: one balance in rupees that goes down as you spend, 
 
 There are 42 more, from a line follower to a smart shopping cart: **[see them all](https://nodenexus.github.io/NodeNexus/)**.
 
+## Open source contributions
+
+- **[mRemoteNG](https://github.com/mRemoteNG/mRemoteNG)**, a remote connections manager for Windows: the plugin list in Options was hidden behind the settings panel. [Fixed and merged](https://github.com/mRemoteNG/mRemoteNG/pull/3792).
+
 ## On the bench
 
 <img src="workspace.jpg" width="300" align="right" alt="My workbench: a spider robot with servo legs, a multimeter and a soldering iron">
