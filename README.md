@@ -1,22 +1,45 @@
+I'm Vaishnav, a third-year CSE (AI & ML) student at Ramdeobaba University in Nagpur. Most of what I make has a microcontroller in it, and then needs an app or a model to go with it.
+
+[Portfolio](https://projectsbyvaish.onrender.com/) · [Résumé](https://projectsbyvaish.onrender.com/resume.pdf) · [All projects](https://nodenexus.github.io/NodeNexus/) · [LinkedIn](https://www.linkedin.com/in/vaishnav-balpande-825715338/) · [vaishdev.work@gmail.com](mailto:vaishdev.work@gmail.com)
+
+<p align="center">
+  <a href="https://nodenexus.github.io/POCKETOS/">
+    <picture>
+      <source media="(max-width: 1100px)" srcset="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/board-small.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/board-dark.svg">
+      <img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/board-light.svg" alt="The pins of a circuit board named NodeNexus: C and C++, FreeRTOS, ESP32, Arduino, Raspberry Pi, SPI, I²C, UART, LoRa, Python, PyTorch, OpenCV, scikit-learn, CrewAI, Kotlin, Rust, TypeScript, JavaScript, Node.js and SQL. Next to each pin stands what I used it for.">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>Each pin is something I've used, with what I used it for. The screen shows PocketOS, my own firmware for the ESP32-S3.<br>Click the board to try it in your browser. The light is Morse code.</sub></p>
+
+<p align="center">
+  <a href="https://github.com/NodeNexus?tab=repositories">
+    <picture>
+      <source media="(max-width: 1100px)" srcset="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/monitor-small.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/monitor-dark.svg">
+      <img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/monitor-light.svg" alt="A serial monitor with the latest from my GitHub: how many repositories in which language, the last commit, and the last pull request that another project merged.">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>Printed again every night by <a href=".github/workflows/snake.yml">a workflow</a> in this repository.</sub></p>
+
+### Open source contributions
+
+[mRemoteNG](https://github.com/mRemoteNG/mRemoteNG), a remote connections manager for Windows: the list of plugins in the options was hidden behind the settings panel. I fixed it in [#3792](https://github.com/mRemoteNG/mRemoteNG/pull/3792).
+
+### Patents
+
+| Title | Status |
+|:--|:--|
+| An Air Cooler | application 202621001788, published February 2026 |
+| A Device for Assisting a User Having Colour Vision Deficiency | application published |
+| A System for Farm Monitoring and Irrigation Control (LoRa) | application filed December 2026 |
+| Soap Dispenser | design patent |
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.png">
-  <img src="header-light.png" width="100%" alt="Vaishnav Balpande. I build intelligent hardware.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/github-contribution-grid-snake.svg" width="100%" alt="A snake that eats my GitHub contributions of the last year">
 </picture>
-
-I study computer science with AI and machine learning at Ramdeobaba University in Nagpur, India. I like taking an idea all the way to a working device: the circuit, the firmware, the software around it, and the AI that makes it useful.
-
-Two of my patent applications are published, a third is filed, and I hold one design patent. The [portfolio](https://projectsbyvaish.onrender.com/) has the details.
-
-**[Portfolio](https://projectsbyvaish.onrender.com/)** · **[All my projects](https://nodenexus.github.io/NodeNexus/)** · **[LinkedIn](https://www.linkedin.com/in/vaishnav-balpande-825715338/)** · **[vaishdev.work@gmail.com](mailto:vaishdev.work@gmail.com)**
-
-## Open source contributions
-
-- **[mRemoteNG](https://github.com/mRemoteNG/mRemoteNG)**, a remote connections manager for Windows: the plugin list in Options was hidden behind the settings panel. [Fixed and merged](https://github.com/mRemoteNG/mRemoteNG/pull/3792).
-
-## What I work with
-
-- **Devices**: C, C++, ESP32, Arduino, Raspberry Pi, FreeRTOS, SPI, I2C, UART, LoRa
-- **AI and vision**: Python, PyTorch, OpenCV, scikit-learn, CrewAI, LangChain
-- **Software**: TypeScript, Kotlin, Node.js, MySQL, MongoDB, Linux, Git
-
-<img src="https://raw.githubusercontent.com/NodeNexus/NodeNexus/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake that eats my GitHub contributions of the last year">
