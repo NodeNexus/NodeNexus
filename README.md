@@ -30,6 +30,8 @@ I'm Vaishnav, a third-year CSE (AI & ML) student at Ramdeobaba University in Nag
 
 [mRemoteNG](https://github.com/mRemoteNG/mRemoteNG), a remote connections manager for Windows: the list of plugins in the options was hidden behind the settings panel. I fixed it in [#3792](https://github.com/mRemoteNG/mRemoteNG/pull/3792).
 
+[ESPAsyncWebServer](https://github.com/ESP32Async/ESPAsyncWebServer), a web server for the ESP32 and ESP8266: the request limit did nothing right after a start, with a window of one hour for the whole first hour ([#531](https://github.com/ESP32Async/ESPAsyncWebServer/pull/531)). Pages with placeholders arrived damaged behind an older nginx, because it asks for them over HTTP/1.0 ([#532](https://github.com/ESP32Async/ESPAsyncWebServer/pull/532)).
+
 ### Patents
 
 | Title | Application |
